@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Bu yerda o'zingizning sozlamalaringiz bo'lishi mumkin
-}
+  /* config options here */
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
